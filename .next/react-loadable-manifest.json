@@ -1,0 +1,42 @@
+{
+  "app\\(auth)\\cadastro\\page.tsx -> @/lib/settings-cache-client": {
+    "id": "app\\(auth)\\cadastro\\page.tsx -> @/lib/settings-cache-client",
+    "files": [
+      "static/chunks/_app-pages-browser_lib_settings-cache-client_ts.js"
+    ]
+  },
+  "app\\(auth)\\login\\page.tsx -> @/lib/settings-cache-client": {
+    "id": "app\\(auth)\\login\\page.tsx -> @/lib/settings-cache-client",
+    "files": [
+      "static/chunks/_app-pages-browser_lib_settings-cache-client_ts.js"
+    ]
+  },
+  "app\\admin\\configuracoes\\visual\\page.tsx -> @/lib/settings-cache-client": {
+    "id": "app\\admin\\configuracoes\\visual\\page.tsx -> @/lib/settings-cache-client",
+    "files": [
+      "static/chunks/_app-pages-browser_lib_settings-cache-client_ts.js"
+    ]
+  },
+  "app\\page.tsx -> @/lib/settings-cache-client": {
+    "id": "app\\page.tsx -> @/lib/settings-cache-client",
+    "files": [
+      "static/chunks/_app-pages-browser_lib_settings-cache-client_ts.js"
+    ]
+  },
+  "components\\common\\DynamicMetadata.tsx -> @/lib/settings-cache-client": {
+    "id": "components\\common\\DynamicMetadata.tsx -> @/lib/settings-cache-client",
+    "files": []
+  },
+  "components\\common\\LoadingScreen.tsx -> @/lib/settings-cache-client": {
+    "id": "components\\common\\LoadingScreen.tsx -> @/lib/settings-cache-client",
+    "files": []
+  },
+  "components\\layout\\Footer.tsx -> @/lib/settings-cache-client": {
+    "id": "components\\layout\\Footer.tsx -> @/lib/settings-cache-client",
+    "files": []
+  },
+  "components\\layout\\Header.tsx -> @/lib/settings-cache-client": {
+    "id": "components\\layout\\Header.tsx -> @/lib/settings-cache-client",
+    "files": []
+  }
+}

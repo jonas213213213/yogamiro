@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700&family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --color-primary-dark: #1a1a2e;
+  --color-primary-navy: #16213e;
+  --color-primary-gold: #ffd700;
+  --color-primary-gold-dark: #ffb700;
+  
+  /* Cores dinâmicas - cada uma é INDEPENDENTE */
+  --color-bg-main: #0f172a;
+  --color-bg-main-dark: #0f172a;
+  --color-carousel-banners: #1A191A;
+  --color-carousel-banners-dark: #1A191A;
+  --color-sidebar: #1f2937;
+  --color-sidebar-dark: #1f2937;
+  --color-navtop: #0f172a;
+  --color-navtop-dark: #0f172a;
+  --color-side-menu-box: #2f3033;
+  --color-side-menu-box-dark: #2f3033;
+  --color-footer: #1e293b;
+  --color-footer-dark: #1e293b;
+  --color-bottom-nav: #000000;
+  --color-bottom-nav-dark: #000000;
+  --color-icons-bottom-nav: #4d9e5e;
+  --color-saldo-navtop: #4d9e5e;
+  --color-btn-deposit-bg: #4d9e5e;
+  --color-btn-deposit-text: #1A191A;
+  --color-btn-deposit-border: transparent;
+  --color-btn-login-bg: #4d9e5e;
+  --color-btn-login-text: #ffffff;
+  --color-btn-login-border: transparent;
+  --color-btn-register-bg: transparent;
+  --color-btn-register-text: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Rajdhani', 'Roboto', sans-serif;
+  font-weight: 400;
+  background-color: var(--color-bg-main, #0f172a);
+  color: var(--text-primary, #ffffff);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Orbitron', 'Bebas Neue', sans-serif;
+  @apply font-bold;
+}
+
+.font-heading {
+  font-family: 'Orbitron', 'Bebas Neue', sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .gradient-gold {
+    @apply bg-gradient-to-r from-yellow-400 via-yellow-500 to-yellow-600;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-yellow-400 to-yellow-600 text-white font-bold py-3 px-6 rounded-lg hover:from-yellow-500 hover:to-yellow-700 transition-all duration-200 shadow-lg hover:shadow-xl;
+  }
+  
+  .btn-secondary {
+    @apply bg-ro-dark-lighter text-white font-semibold py-3 px-6 rounded-lg hover:bg-opacity-80 transition-all duration-200 border border-gray-600 hover:border-yellow-500;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 bg-ro-dark-lighter border border-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-yellow-500 focus:ring-2 focus:ring-yellow-500 focus:ring-opacity-50;
+  }
+}
+
+/* Scrollbar customizada */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-ro-dark;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-yellow-600 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-yellow-500;
+}
+
+/* Animações */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out;
+}
+

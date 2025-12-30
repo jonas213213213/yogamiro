@@ -1,0 +1,56 @@
+{
+  "name": "yogamiro-website",
+  "version": "1.0.0",
+  "description": "Site completo para servidor privado de Ragnarok Online - YogamiRO",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:migrate": "node scripts/migrate.js",
+    "db:seed": "node scripts/seed.js",
+    "db:import": "node scripts/import-ragnarok-db.js",
+    "db:create-admin": "node scripts/create-admin.js",
+    "db:check": "node scripts/check-db.js",
+    "db:fix-connections": "node scripts/fix-connections.js",
+    "diagnostico": "node scripts/diagnostico-completo.js",
+    "reset-db": "node scripts/reset-mysql.js",
+    "forcar-reset": "node scripts/forcar-reset.js",
+    "verificar-deploy": "node scripts/verificar-deploy.js"
+  },
+  "dependencies": {
+    "next": "^14.0.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "nodemailer": "^6.9.7",
+    "multer": "^1.4.5-lts.1",
+    "axios": "^1.6.2",
+    "react-hook-form": "^7.49.2",
+    "react-hot-toast": "^2.4.1",
+    "framer-motion": "^10.16.16",
+    "lucide-react": "^0.303.0",
+    "date-fns": "^3.0.6",
+    "react-markdown": "^9.0.1",
+    "recharts": "^2.10.3",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "@types/react": "^18.2.46",
+    "@types/react-dom": "^18.2.18",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/jsonwebtoken": "^9.0.5",
+    "@types/multer": "^1.4.11",
+    "typescript": "^5.3.3",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.4.0",
+    "eslint": "^8.56.0",
+    "eslint-config-next": "^14.0.4"
+  }
+}
+
